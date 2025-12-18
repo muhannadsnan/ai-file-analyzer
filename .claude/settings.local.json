@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(npm install:*)",
+      "Bash(pnpm --version:*)",
+      "Bash(yarn --version)",
+      "Bash(bun --version)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
